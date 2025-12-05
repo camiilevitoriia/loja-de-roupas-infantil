@@ -1,0 +1,46 @@
+<mat-sidenav-container class="sidenav-container">
+  
+  <mat-sidenav mode="side" opened class="sidenav">
+    
+    <div class="sidenav-header">
+      <img src="https://acdn-us.mitiendanube.com/stores/004/640/781/themes/common/logo-1631637935-1714597571-e7a669365d09d8eaa79c255a027aca871714597572-480-0.webp" 
+           alt="Logo Loja" 
+           class="store-logo-sidebar">
+      <h2>Marias</h2>
+    </div>
+    
+    <mat-nav-list>
+      @for (item of menuItems; track item.label) {
+        <a mat-list-item [routerLink]="item.route">
+          <mat-icon matListItemIcon>{{ item.icon }}</mat-icon>
+          <span matListItemTitle>{{ item.label }}</span>
+        </a>
+      }
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <mat-sidenav-content>
+    
+    <mat-toolbar color="primary" class="top-toolbar">
+      <span>Gerenciamento de Produto</span>
+      <span class="spacer"></span>
+
+      <div class="user-profile">
+        <img src="https://placehold.co/40x40?text=A" alt="Avatar" class="user-avatar">
+        <div class="user-info">
+          <span class="user-name">Admin</span>
+          <span class="user-role">Gerente</span>
+        </div>
+      </div>
+
+      <a mat-stroked-button color="basic" routerLink="/" class="logout-btn">
+        <mat-icon>logout</mat-icon> Sair
+      </a>
+    </mat-toolbar>
+
+    <div class="content-padding">
+      <router-outlet></router-outlet>
+    </div>
+
+  </mat-sidenav-content>
+</mat-sidenav-container>

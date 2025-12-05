@@ -1,0 +1,40 @@
+<mat-toolbar color="primary" class="navbar">
+  <span class="spacer"></span>
+  <a mat-raised-button color="accent" routerLink="/dashboard">
+    <mat-icon>login</mat-icon> Entrar no sistema
+  </a>
+</mat-toolbar>
+
+<div class="container">
+  <header class="hero-section">
+    <img src="https://acdn-us.mitiendanube.com/stores/004/640/781/themes/common/logo-1631637935-1714597571-e7a669365d09d8eaa79c255a027aca871714597572-480-0.webp" alt="Logo Loja" class="store-logo">
+    <h1>Bem vindo a nossa Vitrine</h1>
+    <p>As melhores roupas infantis você encontra aqui.</p>
+  </header>
+
+  @if (products$ | async; as list) {
+    <div class="vitrine-grid">
+      
+      @for (item of list; track item.id) {
+        <mat-card class="product-card">
+          <img mat-card-image [src]="item.imagePath" [alt]="item.name" 
+               onerror="this.onerror=null; this.src='https://placehold.co/300x300?text=Sem+Foto'; this.style.objectFit='contain'">
+          <mat-card-content>
+            <h3>{{ item.name }}</h3>
+            <p class="category">{{ item.category }}</p>
+            <p class="price">{{ item.price | currency:'BRL' }}</p>
+          </mat-card-content>
+        </mat-card>
+      } @empty {
+        <div class="empty-state">
+          <p>Nenhum produto cadastrado</p>
+        </div>
+      }
+
+    </div>
+  } @else {
+    <div class="loading-state">
+      <p>Carregando vitrine...</p>
+    </div>
+  }
+</div>

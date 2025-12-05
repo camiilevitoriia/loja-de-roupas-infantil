@@ -1,0 +1,67 @@
+<div class="mat-elevation-z8 table-container">
+  
+  <div class="header-actions">
+    <h3>Listagem de Produtos</h3>
+    <a mat-raised-button color="primary" routerLink="/dashboard/new">
+      <mat-icon>add</mat-icon> Novo poduto
+    </a>
+  </div>
+
+  <mat-form-field appearance="outline" class="filter-field">
+    <mat-label>Filtrar Produtos</mat-label>
+    <input matInput (keyup)="applyFilter($event)" placeholder="Ex. Vestido, Azul, ou Preço" #input>
+    <mat-icon matSuffix>search</mat-icon>
+  </mat-form-field>
+
+  <table mat-table [dataSource]="dataSource" matSort>
+
+    <ng-container matColumnDef="image">
+      <th mat-header-cell *matHeaderCellDef> Imagem </th>
+      <td mat-cell *matCellDef="let row">
+        <img [src]="row.imagePath" alt="Foto" class="thumb-img" 
+             onerror="this.onerror=null; this.src='https://placehold.co/50x50?text=Sem+Foto'">
+      </td>
+    </ng-container>
+
+    <ng-container matColumnDef="name">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header> Nome </th>
+      <td mat-cell *matCellDef="let row"> {{row.name}} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="description">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header> Descrição </th>
+      <td mat-cell *matCellDef="let row"> {{row.description}} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="category">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header> Categoria </th>
+      <td mat-cell *matCellDef="let row"> {{row.category}} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="price">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header> Preço </th>
+      <td mat-cell *matCellDef="let row"> {{row.price | currency:'BRL'}} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="actions">
+      <th mat-header-cell *matHeaderCellDef> Acoes </th>
+      <td mat-cell *matCellDef="let row">
+        <button mat-icon-button color="primary" (click)="onEdit(row)" matTooltip="Editar">
+          <mat-icon>edit</mat-icon>
+        </button>
+        <button mat-icon-button color="warn" (click)="onDelete(row.id)" matTooltip="Excluir">
+          <mat-icon>delete</mat-icon>
+        </button>
+      </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+
+    <tr class="mat-row" *matNoDataRow>
+      <td class="mat-cell" colspan="6">Nenhum produto encontrado no filtro "{{input.value}}"</td>
+    </tr>
+  </table>
+
+  <mat-paginator [pageSizeOptions]="[5, 10, 25]" showFirstLastButtons></mat-paginator>
+</div>

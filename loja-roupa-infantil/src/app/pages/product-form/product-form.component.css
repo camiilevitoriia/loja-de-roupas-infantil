@@ -1,0 +1,32 @@
+.form-container {
+  max-width: 600px;
+  margin: 20px auto; 
+  padding: 24px;
+  background: white;
+  border-radius: 8px;
+}
+
+.form-header {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.two-col {
+  display: flex;
+  gap: 16px;
+}
+
+.two-col mat-form-field {
+  flex: 1;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}

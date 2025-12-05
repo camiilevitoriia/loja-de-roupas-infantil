@@ -1,0 +1,60 @@
+{
+  "products": [
+    {
+      "name": "Hello Kitty In Love",
+      "category": "Conjuntos",
+      "price": 12,
+      "description": "Conjunto temático Hello Kitty confortável.",
+      "imagePath": "imagens/Hello Kitty In love/1003015676-558b0044e1bc1e924817560748118328-1024-1024.webp",
+      "id": "2"
+    },
+    {
+      "name": "Conjunto Stitch Azu",
+      "category": "Conjuntos",
+      "price": 110.5,
+      "description": "Conjunto azul inspirado no Stitch.",
+      "imagePath": "imagens/Conjunto Stitch Azul/1002835422-31e7632b5cbc0a99e317432549496232-1024-1024.webp",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "Saia Balonê",
+      "description": "Conjunto elegante com saia estilo balonê.",
+      "price": 95,
+      "category": "Saias",
+      "imagePath": "imagens/Conjunto Saia balonê/1002139965-f412dc76b53ee7e56e17317589341109-1024-1024.webp"
+    },
+    {
+      "id": "5",
+      "name": "Conjunto Melissa",
+      "description": "Look moderno e confortável para o dia a dia.",
+      "price": 105,
+      "category": "Conjuntos",
+      "imagePath": "imagens/Conjunto Melissa/1000476589-10b6837531a45812dd17215116696172-1024-1024.webp"
+    },
+    {
+      "id": "6",
+      "name": "Conjunto Lane Rosa",
+      "description": "Conjunto rosa suave com detalhes incríveis.",
+      "price": 115.9,
+      "category": "Conjuntos",
+      "imagePath": "imagens/Conjunto Lane Rosa/1003068794-d5a523544b2c7cd7f517615002054594-1024-1024.webp"
+    },
+    {
+      "name": "teste ",
+      "category": "Acessórios",
+      "price": 10,
+      "description": "acessório teste",
+      "imagePath": "imagens/Vestido coração/1003068883-de9de952ead26524a017614971837152-1024-1024.webp",
+      "id": "4381"
+    },
+    {
+      "id": "f990",
+      "name": "h",
+      "category": "Saias",
+      "price": 9,
+      "description": "hh",
+      "imagePath": "assets/placeholder.png"
+    }
+  ]
+}

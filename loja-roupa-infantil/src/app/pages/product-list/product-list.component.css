@@ -1,0 +1,49 @@
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 8px;
+  background: white;
+  padding: 16px;
+  box-sizing: border-box;}
+
+.header-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+}
+
+.filter-field {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+table {
+  width: 100%;
+}
+
+.thumb-img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin: 5px 0;
+}
+
+
+.mat-column-description {
+  max-width: 250px;       
+  white-space: nowrap;    
+  overflow: hidden;      
+  text-overflow: ellipsis; 
+}
+
+.mat-column-image {
+  width: 80px;
+  text-align: center;
+}
+
+.mat-column-actions {
+  width: 120px;
+  text-align: right;
+}

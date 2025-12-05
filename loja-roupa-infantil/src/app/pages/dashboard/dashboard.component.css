@@ -1,0 +1,95 @@
+.sidenav-container {
+  height: 100vh;
+}
+
+.sidenav {
+  width: 250px;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+}
+
+
+.sidenav-header {
+  height: auto; 
+  min-height: 50px;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+  background-color: #fce4ec; 
+  padding: 20px 0;
+  border-bottom: 1px solid #f8bbd0;
+}
+
+.store-logo-sidebar {
+  width: 100px; 
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 50%; 
+  background: white;
+  padding: 5px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.sidenav-header h2 {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #880e4f; 
+  font-weight: bold;
+}
+
+.top-toolbar {
+  display: flex;
+  align-items: center;
+  background-color: #fff !important; 
+  color: #333 !important; 
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  padding-right: 24px;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+  padding-right: 20px;
+  border-right: 1px solid #eee; 
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+  border: 2px solid #880e4f; 
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.user-name {
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.user-role {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.logout-btn {
+  border-color: #880e4f !important;
+  color: #880e4f !important;
+}
+
+.content-padding {
+  padding: 20px;
+  background-color: #fafafa;
+  min-height: calc(100vh - 64px);
+}
