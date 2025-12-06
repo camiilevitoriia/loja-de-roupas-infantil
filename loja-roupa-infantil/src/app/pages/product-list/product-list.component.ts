@@ -35,7 +35,6 @@ import { ConfirmDialogComponent } from '../confirm-dialog/confirm-dialog.compone
   styleUrls: ['./product-list.component.css']
 })
 export class ProductListComponent implements OnInit {
-  // ATUALIZADO: Removido 'id' e adicionado 'description'
   displayedColumns: string[] = ['image', 'name', 'description', 'category', 'price', 'actions'];
   dataSource = new MatTableDataSource<Product>();
 

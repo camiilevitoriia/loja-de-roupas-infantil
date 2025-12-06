@@ -1,7 +1,7 @@
-import { Component, Input, OnInit } from '@angular/core'; // Adicionado Input
+import { Component, Input, OnInit } from '@angular/core'; 
 import { CommonModule } from '@angular/common';
 import { FormBuilder, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
-import { Router, RouterModule } from '@angular/router'; // Removemos ActivatedRoute
+import { Router, RouterModule } from '@angular/router'; 
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
 import { MatButtonModule } from '@angular/material/button';
@@ -31,7 +31,6 @@ export class ProductFormComponent implements OnInit {
   productForm: FormGroup;
   isEditMode = false;
 
-  // AULA 30: Recebendo o ID diretamente da Rota como Input!
   @Input() id?: string; 
 
   constructor(
@@ -50,7 +49,6 @@ export class ProductFormComponent implements OnInit {
   }
 
   ngOnInit(): void {
-    // Se o @Input id vier preenchido, é edição!
     if (this.id) {
       this.isEditMode = true;
       this.loadProduct(this.id);
